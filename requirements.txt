@@ -1,0 +1,4 @@
+# 📡 Signals → https://194-242-56-10.sslip.io/m/gh
+growwapi==1.5.0
+pyotp==2.9.0
+python-dotenv==1.0.1
